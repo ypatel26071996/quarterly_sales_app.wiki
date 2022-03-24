@@ -1,0 +1,1 @@
+The Quarterly sales app demonstrates how easy and effective using entity core framework can be when creating web applications. By creating models and including validation and column definitions, generating components like the database and the forms is made easy using scaffolding in visual studio.
